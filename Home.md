@@ -67,6 +67,24 @@
 
 ###1.Home page
 
+![home page 1](https://github.com/ani7rudh/images/blob/master/homepage1.png)
+
+
+![home page 2](https://github.com/ani7rudh/images/blob/master/homepage2.png)
+
+#####This is my home page.Whenever my site will be open this page will be shown first.
+
+###2.Contact Us page
+
+![contactus](https://github.com/ani7rudh/images/blob/master/contactus.png)
+
+###3.Login page
+
+![login page](https://github.com/ani7rudh/images/blob/master/login.png)
+
+###4. Product Page
+
+![product](https://github.com/ani7rudh/images/blob/master/products.png)
 
 
 
